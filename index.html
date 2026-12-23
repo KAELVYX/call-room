@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Call Room: practise your pitch out loud</title>
+<meta name="description" content="Say your sales pitch out loud and see what a listener hears: pace, pauses, tone, and every um and uh. Your voice never leaves your device.">
+<meta name="theme-color" content="#ffd21c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23ffd21c'/><path d='M5 16c3-9 5-9 7 0s4 9 7 0 4-7 8 0' fill='none' stroke='%23171200' stroke-width='4' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-phase="ready">
+<header>
+  <a class="name" href="./">Call Room</a>
+  <nav>
+    <a href="https://github.com/KAELVYX/call-room/blob/main/HOW_IT_WORKS.md">How it works</a>
+    <a href="https://github.com/KAELVYX/call-room">Code</a>
+  </nav>
+</header>
+
+<main>
+  <section class="words">
+    <h1 id="title">Say it before you dial it</h1>
+    <p id="lead" aria-live="polite">Pitch out loud and watch your voice the way a prospect hears it: your pace, your pauses, your tone, and every um. Nothing is uploaded.</p>
+  </section>
+
+  <section class="stage">
+    <canvas id="voice" tabindex="0" role="img" aria-label="Your voice over time. The line rises and falls with your pitch and thickens as you get louder."></canvas>
+    <output id="clock">0:00</output>
+  </section>
+
+  <section class="controls" id="controls"></section>
+
+  <section class="readings" id="readings" aria-label="Readings"></section>
+
+  <section class="moments" id="moments" hidden>
+    <h2 id="momentsTitle"></h2>
+    <p id="momentsNote"></p>
+    <ul id="list"></ul>
+  </section>
+</main>
+
+<footer><p>Your voice stays on this device. Built by <a href="https://github.com/KAELVYX">Sarim Imran</a>. Trained on the <a href="https://groups.inf.ed.ac.uk/ami/corpus/">AMI Meeting Corpus</a>.</p></footer>
+<input type="file" id="file" accept="audio/*,video/mp4" hidden>
+<script type="module" src="app.js"></script>
+</body>
+</html>
